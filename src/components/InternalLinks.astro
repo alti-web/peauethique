@@ -1,0 +1,24 @@
+---
+interface LinkItem {
+  href: string;
+  label: string;
+}
+interface Props {
+  title?: string;
+  links: LinkItem[];
+}
+const { title = "À lire aussi", links } = Astro.props;
+---
+
+<aside class="mt-12 p-6 bg-bg-alt rounded-lg">
+  <p class="font-heading text-lg font-semibold mb-4">{title}</p>
+  <ul class="space-y-2">
+    {links.map(link => (
+      <li>
+        <a href={link.href} class="text-primary hover:text-primary-light">
+          → {link.label}
+        </a>
+      </li>
+    ))}
+  </ul>
+</aside>

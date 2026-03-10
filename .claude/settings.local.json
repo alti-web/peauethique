@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:peauethique.com)",
+      "Bash(npm create astro@latest . -- --template minimal --no-install --no-git --typescript strict)",
+      "Bash(npx create-astro@latest peauethique-temp -- --template minimal --no-install --no-git --typescript strict -y)",
+      "Bash(npm install)",
+      "Bash(npx astro add tailwind -y)",
+      "Bash(npx astro add sitemap -y)",
+      "Bash(npx astro build)",
+      "Bash(gh auth status)",
+      "Bash(gh repo view alti-web/peauethique)"
+    ]
+  }
+}
