@@ -9,6 +9,7 @@ interface Props {
 
 const { title, description, canonical } = Astro.props;
 const currentUrl = canonical || Astro.url.pathname;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 ---
 
 <!doctype html>
@@ -35,13 +36,13 @@ const currentUrl = canonical || Astro.url.pathname;
   <body class="bg-bg text-text">
     <header class="border-b border-bg-alt">
       <nav class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
-        <a href="/" class="font-heading text-2xl font-bold text-primary no-underline">Peau Éthique</a>
+        <a href={base} class="font-heading text-2xl font-bold text-primary no-underline">Peau Éthique</a>
         <ul class="hidden md:flex gap-6 text-sm font-medium">
-          <li><a href="/soins-naturels-visage/" class="no-underline hover:text-primary">Soins Visage</a></li>
-          <li><a href="/soins-naturels-corps/" class="no-underline hover:text-primary">Soins Corps</a></li>
-          <li><a href="/ingredients-terroirs-france/" class="no-underline hover:text-primary">Terroirs</a></li>
-          <li><a href="/routine-soin-naturel/" class="no-underline hover:text-primary">Routines</a></li>
-          <li><a href="/cosmetique-ethique/" class="no-underline hover:text-primary">Cosmétique Éthique</a></li>
+          <li><a href={`${base}soins-naturels-visage/`} class="no-underline hover:text-primary">Soins Visage</a></li>
+          <li><a href={`${base}soins-naturels-corps/`} class="no-underline hover:text-primary">Soins Corps</a></li>
+          <li><a href={`${base}ingredients-terroirs-france/`} class="no-underline hover:text-primary">Terroirs</a></li>
+          <li><a href={`${base}routine-soin-naturel/`} class="no-underline hover:text-primary">Routines</a></li>
+          <li><a href={`${base}cosmetique-ethique/`} class="no-underline hover:text-primary">Cosmétique Éthique</a></li>
         </ul>
       </nav>
     </header>
@@ -59,11 +60,11 @@ const currentUrl = canonical || Astro.url.pathname;
         <div>
           <p class="font-semibold text-text mb-2">Nos guides</p>
           <ul class="space-y-1">
-            <li><a href="/soins-naturels-visage/">Soins Visage Naturels</a></li>
-            <li><a href="/soins-naturels-corps/">Soins Corps Naturels</a></li>
-            <li><a href="/ingredients-terroirs-france/">Ingrédients & Terroirs</a></li>
-            <li><a href="/routine-soin-naturel/">Routines par Type de Peau</a></li>
-            <li><a href="/cosmetique-ethique/">Cosmétique Éthique</a></li>
+            <li><a href={`${base}soins-naturels-visage/`}>Soins Visage Naturels</a></li>
+            <li><a href={`${base}soins-naturels-corps/`}>Soins Corps Naturels</a></li>
+            <li><a href={`${base}ingredients-terroirs-france/`}>Ingrédients & Terroirs</a></li>
+            <li><a href={`${base}routine-soin-naturel/`}>Routines par Type de Peau</a></li>
+            <li><a href={`${base}cosmetique-ethique/`}>Cosmétique Éthique</a></li>
           </ul>
         </div>
         <div>

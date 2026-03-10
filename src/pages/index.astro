@@ -1,17 +1,57 @@
 ---
-
+import SeoLayout from '../layouts/SeoLayout.astro';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<SeoLayout title="Peau Éthique : Cosmétiques Naturels des Terroirs Français" description="Découvrez Peau Éthique, la première plateforme française de cosmétiques naturels et locaux. Un terroir, une marque experte, des soins authentiques pour votre peau.">
+
+  <article class="space-y-12">
+    <header class="text-center space-y-4 py-8">
+      <h1 class="text-4xl md:text-5xl font-heading font-bold text-primary leading-tight">Cosmétiques naturels des terroirs français</h1>
+      <p class="text-xl text-text-light max-w-2xl mx-auto leading-relaxed">La première plateforme qui réunit les meilleurs soins naturels issus des régions de France. Un terroir, un savoir-faire, un soin d'exception.</p>
+    </header>
+
+    <section class="space-y-6">
+      <h2 class="text-2xl font-heading font-semibold text-text">Nos guides beauté naturelle</h2>
+      <p>Explorez nos guides complets pour prendre soin de votre peau avec des cosmétiques naturels, bio et éthiques. Chaque guide est conçu pour vous aider à faire les meilleurs choix selon votre type de peau et vos valeurs.</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <a href="/peauethique/soins-naturels-visage/" class="block p-6 bg-bg-alt rounded-lg no-underline hover:shadow-md transition-shadow">
+          <h3 class="font-heading text-lg font-semibold text-primary mb-2">Soins Naturels Visage</h3>
+          <p class="text-sm text-text-light">Nettoyants, hydratants, anti-âge : le guide complet des soins visage naturels issus des terroirs français.</p>
+        </a>
+
+        <a href="/peauethique/soins-naturels-corps/" class="block p-6 bg-bg-alt rounded-lg no-underline hover:shadow-md transition-shadow">
+          <h3 class="font-heading text-lg font-semibold text-primary mb-2">Soins Naturels Corps</h3>
+          <p class="text-sm text-text-light">Hydratation, gommages, soins des mains et pieds : prenez soin de votre corps avec des cosmétiques bio.</p>
+        </a>
+
+        <a href="/peauethique/ingredients-terroirs-france/" class="block p-6 bg-bg-alt rounded-lg no-underline hover:shadow-md transition-shadow">
+          <h3 class="font-heading text-lg font-semibold text-primary mb-2">Ingrédients & Terroirs</h3>
+          <p class="text-sm text-text-light">Lavande de Provence, algues de Bretagne, immortelle de Corse : découvrez les trésors cosmétiques des régions françaises.</p>
+        </a>
+
+        <a href="/peauethique/routine-soin-naturel/" class="block p-6 bg-bg-alt rounded-lg no-underline hover:shadow-md transition-shadow">
+          <h3 class="font-heading text-lg font-semibold text-primary mb-2">Routines par Type de Peau</h3>
+          <p class="text-sm text-text-light">Peau sèche, grasse, sensible ou mature : trouvez la routine de soins naturels adaptée à vos besoins.</p>
+        </a>
+
+        <a href="/peauethique/cosmetique-ethique/" class="block p-6 bg-bg-alt rounded-lg no-underline hover:shadow-md transition-shadow md:col-span-2">
+          <h3 class="font-heading text-lg font-semibold text-primary mb-2">Cosmétique Éthique & Responsable</h3>
+          <p class="text-sm text-text-light">Labels bio, circuit court, emballages éco-responsables : faites des choix beauté en accord avec vos valeurs.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="space-y-4">
+      <h2 class="text-2xl font-heading font-semibold text-text">Pourquoi Peau Éthique ?</h2>
+      <p>Chez Peau Éthique, nous croyons que les meilleurs soins naissent de la rencontre entre un terroir d'exception et un savoir-faire artisanal. Chaque région de France possède des richesses botaniques uniques, façonnées par le climat, le sol et des générations de savoir-faire.</p>
+      <ul class="space-y-2 list-none pl-0">
+        <li class="flex items-start gap-3"><span class="text-primary font-bold">01.</span> <span><strong>Des ingrédients locaux</strong> — Lavande de Provence, immortelle de Corse, algues de Bretagne, violette de Toulouse.</span></li>
+        <li class="flex items-start gap-3"><span class="text-primary font-bold">02.</span> <span><strong>Un circuit court</strong> — Du producteur à votre salle de bain, pour des actifs frais et une empreinte carbone réduite.</span></li>
+        <li class="flex items-start gap-3"><span class="text-primary font-bold">03.</span> <span><strong>Une transparence totale</strong> — Traçabilité de chaque ingrédient, labels certifiés, formulations clean.</span></li>
+        <li class="flex items-start gap-3"><span class="text-primary font-bold">04.</span> <span><strong>Une beauté responsable</strong> — Emballages éco-conçus, engagement zéro déchet, respect du vivant.</span></li>
+      </ul>
+    </section>
+  </article>
+
+</SeoLayout>
